@@ -8,7 +8,8 @@
    ========================================================================== */
 
 .hero-banner-section {
-  padding: 3rem 0 4rem 0;
+  padding-top: 3rem;
+  padding-bottom: 4rem;
 }
 
 .hero-banner {
@@ -194,12 +195,13 @@
    NUEVA SECCIÓN: DOS TARJETAS SEPARANDO TECNOLOGÍAS CON SUS LOGOS (INDEX.HTML)
    ========================================================================== */
 .tech-cards-section {
-  padding: 1.5rem 0 4.5rem 0;
+  padding-top: 1.5rem;
+  padding-bottom: 4.5rem;
 }
 
 .tech-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   gap: 2.25rem;
 }
 
@@ -319,6 +321,67 @@
   font-size: 0.82rem;
   color: var(--color-text-muted);
   line-height: 1.35;
+}
+
+/* ==========================================================================
+   SECCIÓN DE FORTALEZAS DESTACADAS / ÁREAS DE ENFOQUE (INDEX.HTML)
+   ========================================================================== */
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 2rem;
+}
+
+.highlight-card {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  box-shadow:
+    0 15px 35px rgba(15, 23, 42, 0.05),
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.95);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(139, 92, 246, 0.5);
+  box-shadow:
+    0 22px 45px rgba(139, 92, 246, 0.16),
+    0 0 22px rgba(6, 182, 212, 0.16);
+}
+
+.highlight-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--grad-purple-celeste-soft);
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.85);
+}
+
+.highlight-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.highlight-desc {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.62;
 }
 
 /* ==========================================================================
@@ -473,7 +536,7 @@
    ========================================================================== */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 2rem;
 }
 
@@ -573,7 +636,7 @@
    ========================================================================== */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 2.25rem;
 }
 
@@ -893,15 +956,41 @@ textarea.form-control {
     font-size: 1.5rem;
   }
 
+  .hero-banner-section {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+  }
+
   .hero-banner {
-    padding: 2rem 1.5rem;
+    padding: 1.85rem 1.35rem;
+  }
+
+  .hero-banner-photo-wrapper {
+    min-height: 250px;
+  }
+
+  .hero-banner-photo {
+    max-width: 220px;
+  }
+
+  .hero-spotlight {
+    width: 210px;
+    height: 210px;
   }
 
   .tech-card,
+  .highlight-card,
+  .skill-category,
   .bio-card,
   .timeline-card,
+  .channel-card,
   .contact-form-card {
-    padding: 1.75rem;
+    padding: 1.45rem;
+  }
+
+  .tech-logo-item {
+    padding: 0.75rem 0.9rem;
+    gap: 0.9rem;
   }
 
   .form-actions {
